@@ -61,6 +61,7 @@ TypeScript, Docker Compose. Модель — `deepseek-v4.1-flash` через MA
 │   ├── fixtures/       # синтетический реестр ЕГЭ (ФИС-имитация)
 │   └── hermes-profile/ # профиль Hermes: config.yaml, SOUL.md, плагины
 ├── frontend/           # React + TypeScript: чат с агентом
+├── redteam/            # учебник и инструменты красной команды
 ├── scripts/            # e2e-проверки (e2e_minimal_agent.py)
 ├── tests/              # pytest (48 тестов)
 └── docs/               # архитектура, развёртывание, статус
